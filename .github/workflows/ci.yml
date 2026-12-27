@@ -72,7 +72,7 @@ jobs:
       # v8+ of the action runs golangci-lint v2, which is what .golangci.yaml
       # is written for; v6 installs the v1 line, built with an older Go than
       # this module targets, and refuses to start.
-      - uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+      - uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           version: v2.13.2
       - name: go.mod is tidy
@@ -96,7 +96,7 @@ jobs:
         run: |
           go vet ./...
           go test ./...
-      - uses: golangci/golangci-lint-action@ba0d7d2ec06a0ea1cb5fa41b2e4a3ab91d21278a # v9.3.0
+      - uses: golangci/golangci-lint-action@7ea8a6a1a5d2fe712d3dd4b2c555144a110eb5b6 # v10.0.0
         with:
           version: v2.13.2
           working-directory: e2e
